@@ -1,0 +1,17 @@
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\bin\Debug\net8.0-windows\Project.exe
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\bin\Debug\net8.0-windows\Project.deps.json
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\bin\Debug\net8.0-windows\Project.runtimeconfig.json
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\bin\Debug\net8.0-windows\Project.dll
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\bin\Debug\net8.0-windows\Project.pdb
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\obj\Debug\net8.0-windows\Project.Form1.resources
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\obj\Debug\net8.0-windows\Project.csproj.GenerateResource.cache
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\obj\Debug\net8.0-windows\Project.GeneratedMSBuildEditorConfig.editorconfig
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\obj\Debug\net8.0-windows\Project.AssemblyInfoInputs.cache
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\obj\Debug\net8.0-windows\Project.AssemblyInfo.cs
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\obj\Debug\net8.0-windows\Project.csproj.CoreCompileInputs.cache
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\obj\Debug\net8.0-windows\Project.sourcelink.json
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\obj\Debug\net8.0-windows\Project.dll
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\obj\Debug\net8.0-windows\refint\Project.dll
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\obj\Debug\net8.0-windows\Project.pdb
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\obj\Debug\net8.0-windows\Project.genruntimeconfig.cache
+D:\Уни\NBU\05 Sem\C#\Project1\Project\Project\obj\Debug\net8.0-windows\ref\Project.dll

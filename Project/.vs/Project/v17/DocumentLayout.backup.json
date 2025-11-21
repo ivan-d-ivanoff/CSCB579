@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\\NBU\\05 Sem\\C#\\Project1\\Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D66D840-D43D-47A3-80DF-4E784CE806D1}|Project\\Project.csproj|d:\\\u0443\u043D\u0438\\nbu\\05 sem\\c#\\project1\\project\\project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D66D840-D43D-47A3-80DF-4E784CE806D1}|Project\\Project.csproj|solutionrelative:project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D66D840-D43D-47A3-80DF-4E784CE806D1}|Project\\Project.csproj|d:\\\u0443\u043D\u0438\\nbu\\05 sem\\c#\\project1\\project\\project\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D66D840-D43D-47A3-80DF-4E784CE806D1}|Project\\Project.csproj|solutionrelative:project\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D66D840-D43D-47A3-80DF-4E784CE806D1}|Project\\Project.csproj|d:\\\u0443\u043D\u0438\\nbu\\05 sem\\c#\\project1\\project\\project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3D66D840-D43D-47A3-80DF-4E784CE806D1}|Project\\Project.csproj|solutionrelative:project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D66D840-D43D-47A3-80DF-4E784CE806D1}|Project\\Project.csproj|d:\\\u0443\u043D\u0438\\nbu\\05 sem\\c#\\project1\\project\\project\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D66D840-D43D-47A3-80DF-4E784CE806D1}|Project\\Project.csproj|solutionrelative:project\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Models.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\\NBU\\05 Sem\\C#\\Project1\\Project\\Project\\Models.cs",
+              "RelativeDocumentMoniker": "Project\\Models.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\\NBU\\05 Sem\\C#\\Project1\\Project\\Project\\Models.cs",
+              "RelativeToolTip": "Project\\Models.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T06:36:08.317Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\\NBU\\05 Sem\\C#\\Project1\\Project\\Project\\Form1.cs",
+              "RelativeDocumentMoniker": "Project\\Form1.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\\NBU\\05 Sem\\C#\\Project1\\Project\\Project\\Form1.cs [Design]",
+              "RelativeToolTip": "Project\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:41:42.561Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\\NBU\\05 Sem\\C#\\Project1\\Project\\Project\\Form1.cs",
+              "RelativeDocumentMoniker": "Project\\Form1.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\\NBU\\05 Sem\\C#\\Project1\\Project\\Project\\Form1.cs",
+              "RelativeToolTip": "Project\\Form1.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAAwMMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:33:25.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\\NBU\\05 Sem\\C#\\Project1\\Project\\Project\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Project\\Form1.Designer.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\\NBU\\05 Sem\\C#\\Project1\\Project\\Project\\Form1.Designer.cs",
+              "RelativeToolTip": "Project\\Form1.Designer.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAqwJUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:05:38.55Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
